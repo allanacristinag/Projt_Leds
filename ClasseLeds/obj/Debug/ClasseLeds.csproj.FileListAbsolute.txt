@@ -1,0 +1,10 @@
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\obj\Debug\ClasseLeds.csproj.AssemblyReference.cache
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\obj\Debug\ClasseLeds.Form1.resources
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\obj\Debug\ClasseLeds.Properties.Resources.resources
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\obj\Debug\ClasseLeds.csproj.GenerateResource.cache
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\obj\Debug\ClasseLeds.csproj.CoreCompileInputs.cache
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\bin\Debug\ClasseLeds.exe.config
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\bin\Debug\ClasseLeds.exe
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\bin\Debug\ClasseLeds.pdb
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\obj\Debug\ClasseLeds.exe
+C:\Users\allan\source\repos\Classe_Leds\ClasseLeds\obj\Debug\ClasseLeds.pdb
